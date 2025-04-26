@@ -1,7 +1,7 @@
 # Welcome to LiteDBAdmin Wiki
 
 <div align="center">
-<img src="src/screenshots/logo.png" alt="LiteDBAdmin Logo" width="100" style="border-radius: 50%;"/>
+<img src="https://litedbadmin.eternalbytes.in/screenshots/logo.png" alt="LiteDBAdmin Logo" width="100" style="border-radius: 50%;"/>
 
 **A lightweight yet powerful SQL administration tool for database management**
 </div>
@@ -11,7 +11,7 @@
 LiteDBAdmin provides a professional interface for database operations with a responsive design that works across all devices. Built for developers who need quick, efficient access to their databases with a clean, modern interface.
 
 <div align="center">
-<img src="src/screenshots/dashboard.png" alt="LiteDBAdmin Screenshot" width="80%" style="border-radius: 8px;"/>
+<img src="https://litedbadmin.eternalbytes.in/screenshots/dashboard.png" alt="LiteDBAdmin Screenshot" width="80%" style="border-radius: 8px;"/>
 </div>
 
 ## Live Demo
