@@ -21,7 +21,7 @@ Try LiteDBAdmin without installation:
 🔗 [https://litedbadmin.eternalbytes.in](https://litedbadmin.eternalbytes.in)
 
 **Demo Credentials:**
-- Password: `demo123`
+- Password: `@ayushx309@`
 
 ## Quick Links
 
